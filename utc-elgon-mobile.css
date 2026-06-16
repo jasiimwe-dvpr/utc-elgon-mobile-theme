@@ -1,0 +1,156 @@
+:root {
+  --utc-primary: #0B295A;
+  --utc-primary-dark: #080F30;
+  --utc-primary-tint: #0E3561;
+  --utc-red: #C4111D;
+  --utc-yellow: #F5EA0F;
+  --utc-black: #161312;
+  --utc-brown: #AC5C26;
+  --utc-light: #FFFFFF;
+  --utc-soft: #EEF2F4;
+  --utc-grey: #809C98;
+
+  --ion-color-primary: #0B295A;
+  --ion-color-primary-rgb: 11, 41, 90;
+  --ion-color-primary-contrast: #FFFFFF;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #09244F;
+  --ion-color-primary-tint: #233E6B;
+
+  --ion-color-secondary: #C4111D;
+  --ion-color-secondary-rgb: 196, 17, 29;
+  --ion-color-secondary-contrast: #FFFFFF;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #AC0F1A;
+  --ion-color-secondary-tint: #CA2934;
+
+  --ion-color-warning: #F5EA0F;
+  --ion-color-warning-rgb: 245, 234, 15;
+  --ion-color-warning-contrast: #161312;
+  --ion-color-warning-contrast-rgb: 22, 19, 18;
+  --ion-color-warning-shade: #D8CE0D;
+  --ion-color-warning-tint: #F6EC27;
+
+  --ion-color-dark: #161312;
+  --ion-color-medium: #809C98;
+  --ion-color-light: #EEF2F4;
+
+  --core-header-toolbar-background: #FFFFFF;
+  --core-header-toolbar-color: #161312;
+}
+
+/* Main buttons */
+ion-button,
+.button,
+button {
+  --background: #0B295A;
+  --color: #FFFFFF;
+  --border-radius: 10px;
+  font-weight: 600;
+}
+
+/* Button hover / active effect */
+ion-button:hover,
+.button:hover,
+button:hover {
+  --background: #080F30;
+}
+
+/* Outline / secondary buttons */
+ion-button.button-outline,
+.secondary-button {
+  --background: #FFFFFF;
+  --color: #0B295A;
+  --border-color: #0B295A;
+  --border-width: 1.5px;
+  --border-style: solid;
+}
+
+/* Important action buttons */
+ion-button[color="secondary"],
+.button-secondary {
+  --background: #C4111D;
+  --color: #FFFFFF;
+}
+
+/* Selected tabs and active navigation */
+ion-tab-button.tab-selected,
+ion-tab-button[aria-selected="true"] {
+  color: #0B295A;
+}
+
+ion-tab-button.tab-selected ion-icon,
+ion-tab-button[aria-selected="true"] ion-icon {
+  color: #0B295A;
+}
+
+/* Bottom tab active highlight */
+core-tabs-outlet ion-tab-bar ion-tab-button.tab-selected {
+  color: #0B295A;
+}
+
+/* Badges / notification bubbles */
+ion-badge,
+.badge {
+  --background: #C4111D;
+  --color: #FFFFFF;
+}
+
+/* Links */
+a {
+  color: #0B295A;
+}
+
+/* Icons that use primary color */
+.text-primary,
+.color-primary {
+  color: #0B295A !important;
+}
+
+/* Cards and course panels */
+ion-card,
+.card {
+  --background: #FFFFFF;
+  border: 1px solid #EEF2F4;
+  border-radius: 12px;
+}
+
+/* Inputs / search boxes */
+ion-input,
+input,
+textarea,
+select {
+  --highlight-color-focused: #0B295A;
+}
+
+/* Checkbox and radio selected color */
+ion-checkbox,
+ion-radio {
+  --color-checked: #0B295A;
+}
+
+/* Progress bars */
+ion-progress-bar {
+  --progress-background: #0B295A;
+}
+
+/* Toolbar/header */
+ion-toolbar {
+  --background: #FFFFFF;
+  --color: #161312;
+}
+
+/* Active menu items */
+.item-current,
+.active,
+.selected {
+  color: #0B295A;
+}
+
+/* Small UTC Elgon accent line/highlight */
+.utc-accent,
+.highlight,
+.mark {
+  background-color: #F5EA0F;
+  color: #161312;
+}
